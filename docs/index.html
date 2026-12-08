@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JWT &amp; OAuth 2.1 Guard — RFC 8725 JWT &amp; OIDC Security Auditor</title>
+  <meta name="description" content="100% client-side privacy-safe IETF RFC 8725 JWT and OAuth 2.1 / OIDC Discovery security auditor. Never upload production tokens to third-party servers.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">IETF RFC 8725 · OAuth 2.1 PKCE · 100% Client-Side (Zero Token Uploads)</div>
+      <h1>JWT &amp; OAuth 2.1 Guard</h1>
+      <p class="subtitle">Audit compact JWTs and OIDC discovery JSON for alg=none bypasses, jku/kid key confusion, immortal TTLs, leaked payload PII, and deprecated OAuth 2.1 grants — directly in your browser.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/OnTechnologyCo/jwt-oauth21-guard/releases/tag/v1.0.0" target="_blank" rel="noopener">Download CLI v1.0.0</a>
+        <a class="btn secondary" href="https://github.com/OnTechnologyCo/jwt-oauth21-guard" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toolbar">
+        <h2>Interactive JWT &amp; OIDC Discovery Auditor</h2>
+        <div class="btn-group">
+          <button id="loadVulnerableBtn" class="btn small" type="button">Load Vulnerable Auth Bundle</button>
+          <button id="loadHardenedBtn" class="btn small" type="button">Load Hardened Auth Bundle</button>
+          <label class="btn small file-label">
+            Open Local .json
+            <input id="fileInput" type="file" accept=".json,.jwt,.txt,application/json,text/plain">
+          </label>
+        </div>
+      </div>
+
+      <label for="authInput" class="sr-only">JWT or OIDC JSON Bundle Input</label>
+      <textarea id="authInput" rows="12" spellcheck="false" placeholder="Paste a raw JWT (header.payload.sig) or { jwt, oidcDiscovery } JSON bundle..."></textarea>
+
+      <div class="run-row">
+        <button id="auditBtn" class="btn primary" type="button">Audit JWT &amp; OAuth 2.1</button>
+        <span id="metaBadge" class="meta-pill">Algorithm: —</span>
+      </div>
+
+      <div id="scoreBanner" class="score-banner" role="status" aria-live="polite"></div>
+      <ul id="findingsList" class="findings-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MIT Licensed · Built by <a href="https://github.com/OnTechnologyCo" target="_blank" rel="noopener">OnTechnologyCo</a> · 100% local decoding, zero telemetry, zero server uploads.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

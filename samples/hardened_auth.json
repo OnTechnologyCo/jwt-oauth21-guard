@@ -1,0 +1,12 @@
+{
+  "jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImF0K2p3dCIsImtpZCI6ImtleS0yMDI2LTEyIn0.eyJpc3MiOiJodHRwczovL2F1dGguYWNtZS5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9hcGkuYWNtZS5leGFtcGxlIiwic3ViIjoidXNyXzEwMSIsImlhdCI6MTc5NjczMDAwMCwiZXhwIjoxNzk2NzMzNjAwLCJqdGkiOiJ0b2tfOTk5In0.MEUCIQExampleValidSignatureSegmentPlaceholder",
+  "oidcDiscovery": {
+    "issuer": "https://auth.acme.example",
+    "authorization_endpoint": "https://auth.acme.example/oauth2/authorize",
+    "token_endpoint": "https://auth.acme.example/oauth2/token",
+    "jwks_uri": "https://auth.acme.example/.well-known/jwks.json",
+    "response_types_supported": ["code"],
+    "grant_types_supported": ["authorization_code", "refresh_token"],
+    "code_challenge_methods_supported": ["S256"]
+  }
+}

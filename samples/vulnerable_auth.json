@@ -1,0 +1,12 @@
+{
+  "jwt": "eyJhbGciOiJub25lIiwiamt1IjoiaHR0cDovL2V2aWwuZXhhbXBsZS9qd2tzLmpzb24iLCJraWQiOiIuLi8uLi9ldGMvcGFzc3dkIn0.eyJzdWIiOiJ1c3JfMTAxIiwiaWF0IjoxNzk2NzAwMDAwLCJleHAiOjE3OTkzMDAwMDAsInBhc3N3b3JkIjoic3VwZXJzZWNyZXQiLCJzc24iOiIxMjMtNDUtNjc4OSJ9.",
+  "oidcDiscovery": {
+    "issuer": "http://auth.legacy.example",
+    "authorization_endpoint": "http://auth.legacy.example/authorize",
+    "token_endpoint": "https://auth.legacy.example/token",
+    "jwks_uri": "http://auth.legacy.example/jwks.json",
+    "response_types_supported": ["code", "token"],
+    "grant_types_supported": ["authorization_code", "password"],
+    "code_challenge_methods_supported": ["plain"]
+  }
+}
